@@ -1,0 +1,150 @@
+body{ 
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container */
+.container{
+    width: 90%;
+    max-width: 900px;
+    margin: 20px auto;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;    
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 22px;
+}
+
+/* Date section  */
+.date-section{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.date-section input{
+    padding: 6px;
+    font-size: 14px;
+    width: 100%;
+    max-width: 200px;
+}
+
+/* Input Section  */
+.input-section{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;   /* IMPORTANT for mobile */
+    margin-bottom: 20px;
+}
+
+.input-section input{
+    padding: 10px;
+    font-size: 14px;
+    width: 100%;
+    max-width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.input-section button{
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    background: #4CAF50;
+    color: white;
+    cursor: pointer;
+    width: 100%;
+    max-width: 150px;
+}
+
+.input-section button:hover{
+    background: #45a049;
+}
+
+/* Table (Scrollable on mobile) */
+.table-wrapper{
+    overflow-x: auto;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    min-width: 500px; /* prevents breaking */
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+    font-size: 14px;
+}
+
+table th{
+    background: #4CAF50;
+    color: white;
+}
+
+/* Status */
+.absent{
+    color: red;
+    font-weight: bold;
+}
+
+.present{
+    color: green;
+    font-weight: bold;
+}
+
+/* Buttons */
+.status-btn{
+    padding: 6px 10px;
+    border: none;
+    margin: 2px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.present-btn{
+    background: #4CAF50;
+    color: white;
+}
+
+.absent-btn{
+    background: #f44336;
+    color: white;
+}
+
+/* 🔥 Mobile Specific */
+@media (max-width: 600px){
+
+    h1{
+        font-size: 18px;
+    }
+
+    .container{
+        padding: 10px;
+    }
+
+    table th, table td{
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .status-btn{
+        font-size: 11px;
+        padding: 5px;
+    }
+}

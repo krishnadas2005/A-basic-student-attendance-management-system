@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Attendance System</title>
+
+    <link rel="icon" href="logo.png" type="image/png">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Attendance System</h1>
+
+        <div class="date-section">
+            <label for="attendanceDate">Select Date:</label><br>
+            <input type="date" id="attendanceDate">
+        </div>
+
+        <!-- Input Section -->
+        <div class="input-section">
+            <input type="text" id="studentName" placeholder="Enter Student Name">
+            <button onclick="addStudent()">Add Student</button>
+        </div>
+
+        <!-- ✅ Table Wrapper for Mobile Scroll -->
+        <div class="table-wrapper">
+            <table id="attendanceTable">
+                <thead>
+                    <tr>
+                        <th>Roll No</th>
+                        <th>Student Name</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
